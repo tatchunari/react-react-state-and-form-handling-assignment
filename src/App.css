@@ -21,6 +21,10 @@ body {
   background-color: var(--muted-color-100);
 }
 
+h1 {
+  color: var(--secondary-color)
+}
+
 .app-wrapper {
   display: flex;
   flex-direction: column;
@@ -123,10 +127,21 @@ input::placeholder {
   margin-bottom: 10px;
 }
 
+.input-warning {
+  background-color: var(--secondary-color);
+  margin-right: 500px;
+  margin-top: 10px;
+  padding: 12px;
+  color: #FFFF;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
 label {
   display: flex;
   align-items: center;
   font-size: 40px;
+  color: var(--secondary-color)
 }
 
 .post-form {
